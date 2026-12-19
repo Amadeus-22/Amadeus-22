@@ -8,12 +8,12 @@
   <source media="(max-width: 700px) and (prefers-color-scheme: light)" srcset="./assets/nameplate-m-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/nameplate.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/nameplate-light.svg">
-  <img src="./assets/nameplate.svg" width="100%" alt="AMADEUS — Pedro Barbosa — Software Engineer and Quant Researcher: DevOps and automation, blockchain infrastructure, systems in Go and PHP — Rio de Janeiro, UTC−3, EN & PT, remote">
+  <img src="./assets/nameplate.svg" width="100%" alt="AMADEUS — Pedro Barbosa — Software Engineer, DevOps and Security: DevOps and automation, security, blockchain infrastructure, Go and Python — Rio de Janeiro, UTC−3, EN & PT, remote">
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/at-a-glance.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/at-a-glance-light.svg">
-  <img src="./assets/at-a-glance.svg" width="100%" alt="DevOps: Linux, Kubernetes, CI/CD · Blockchain: nodes and contracts · Quant research and backtesting · UTC−3, English and Português, remote">
+  <img src="./assets/at-a-glance.svg" width="100%" alt="DevOps: Linux, Kubernetes, CI/CD · Security: detection and vulnerability scanning · Blockchain: nodes and contracts · UTC−3, English and Português, remote">
 </picture>
 </p>
 

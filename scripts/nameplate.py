@@ -15,10 +15,10 @@ TEMAS = {
 
 def placa(tema, movel=False):
     T = TEMAS[tema]
-    w, h = (560, 240) if movel else (1280, 236)
+    w, h = (560, 240) if movel else (1280, 304)
     cx = w / 2
     p = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-labelledby="t">',
-         '  <title id="t">AMADEUS — Pedro Barbosa — Software Engineer and Quant Researcher</title>',
+         '  <title id="t">AMADEUS — Pedro Barbosa — Software Engineer — DevOps and Security</title>',
          f'''  <defs><linearGradient id="r{tema[0]}{int(movel)}" x1="0" y1="0" x2="1" y2="0">
     <stop offset="0" stop-color="{T['papel']}" stop-opacity="0"/>
     <stop offset="0.5" stop-color="{T['papel']}"/>
@@ -45,20 +45,20 @@ def placa(tema, movel=False):
              f'width="{360 if movel else 640}" height="2" fill="url(#r{tema[0]}{int(movel)})"/>')
 
     if movel:
-        for i, l in enumerate(["SOFTWARE ENGINEER", "QUANT RESEARCHER"]):
+        for i, l in enumerate(["SOFTWARE ENGINEER", "DEVOPS &amp; SECURITY"]):
             p.append(f'  <text x="{cx}" y="{y2+28+i*24}" text-anchor="middle" font-family="{MONO}" '
                      f'font-size="16" font-weight="700" fill="{T["papel"]}" letter-spacing="1.8">{l}</text>')
         y3 = y2 + 82
         p.append(f'  <text x="{cx}" y="{y3}" text-anchor="middle" font-family="{MONO}" font-size="14" '
-                 f'fill="{T["txt"]}">DevOps &#183; Blockchain &#183; Go &#183; PHP</text>')
+                 f'fill="{T["txt"]}">DevOps &#183; Security &#183; Blockchain &#183; Go</text>')
         y4 = y3 + 28
     else:
         p.append(f'  <text x="{cx}" y="{y2+34}" text-anchor="middle" font-family="{MONO}" '
                  f'font-size="22" font-weight="700" fill="{T["papel"]}" letter-spacing="4.5">'
-                 f'SOFTWARE ENGINEER // QUANT RESEARCHER</text>')
+                 f'SOFTWARE ENGINEER // DEVOPS &amp; SECURITY</text>')
         y3 = y2 + 68
         p.append(f'  <text x="{cx}" y="{y3}" text-anchor="middle" font-family="{MONO}" font-size="17" '
-                 f'fill="{T["txt"]}">DevOps and automation &#183; blockchain infrastructure &#183; systems in Go and PHP</text>')
+                 f'fill="{T["txt"]}">DevOps and automation &#183; security &#183; blockchain infrastructure &#183; Go and Python</text>')
         y4 = y3 + 34
 
     p.append(f'  <text x="{cx}" y="{y4}" text-anchor="middle" font-family="{MONO}" '

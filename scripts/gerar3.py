@@ -106,10 +106,10 @@ def card_m(tit, corpo, arq, idp, tema, w=560, h=420):
 def glance(arq, idp, tema):
     T = TEMAS[tema]
     w, h = 1280, 150
-    cel = [("DEVOPS","Linux · K8s · CI/CD"), ("BLOCKCHAIN","nodes · contracts"),
-           ("QUANT","research &amp; backtesting"), ("UTC−3","EN · PT · remote")]
+    cel = [("DEVOPS","Linux · K8s · CI/CD"), ("SECURITY","detection · scanning"),
+           ("BLOCKCHAIN","nodes · contracts"), ("UTC−3","EN · PT · remote")]
     p = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-labelledby="t">',
-         '  <title id="t">DevOps: Linux, Kubernetes, CI/CD. Blockchain: nodes, contracts, monitors. Quant research and backtesting. UTC minus 3, English and Portugues, remote.</title>',
+         '  <title id="t">DevOps: Linux, Kubernetes, CI/CD. Security: detection and vulnerability scanning. Blockchain: nodes, contracts, monitors. UTC minus 3, English and Portugues, remote.</title>',
          base(w, h, T, idp), cantos(w, h, T, n=20, sw=2.0),
          f'  <rect x="0" y="0" width="{w}" height="3" fill="url(#red{idp})"/>']
     for i in range(1, 4):
