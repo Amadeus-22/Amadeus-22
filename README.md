@@ -252,6 +252,6 @@ platform to a TypeScript monorepo (React, Next.js, NestJS, PostgreSQL).
 
 <p align="center">
   <a href="mailto:barbosamaverickv8@gmail.com"><img src="https://img.shields.io/badge/barbosamaverickv8@gmail.com-c1121f?style=for-the-badge&logo=gmail&logoColor=e8eef6" alt="Email"></a>
-  <a href="https://dilectusadeo.com/"><img src="https://img.shields.io/badge/dilectusadeo.com-1c2430?style=for-the-badge&logo=googlechrome&logoColor=e8eef6" alt="Website"></a>
+  <a href="https://amadeus-22.github.io/portfolio/"><img src="https://img.shields.io/badge/amadeus--22.github.io%2Fportfolio-1c2430?style=for-the-badge&logo=googlechrome&logoColor=e8eef6" alt="Website: amadeus-22.github.io/portfolio"></a>
 </p>
 
