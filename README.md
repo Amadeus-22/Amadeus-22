@@ -97,7 +97,7 @@ market data silently lost. Watches Binance, Kraken and Mercado Bitcoin trades an
 KleverChain blocks live, tells a known gap from a silent one, writes clean
 QuantConnect LEAN data, with an optional Grafana dashboard. Open source, Go.
 
-**[costbasis-br](https://github.com/Amadeus-22/costbasis-br)** — Brazilian crypto
+**[costbasis-br](https://github.com/NER-ELOHIM/costbasis-br)** — Brazilian crypto
 cost basis with exact arithmetic; tax rules are dated, cited data instead of code. Go.
 
 **[permwatch](https://github.com/Amadeus-22/permwatch)** — shows who can sign for a
@@ -105,7 +105,7 @@ KleverChain account, flags risky permissions and alerts by webhook or Telegram w
 they change; also watches spending-limit vaults. Ships with an Ansible role and a
 Helm chart, each tested end to end, and was verified against testnet. Go.
 
-**[rpcgate](https://github.com/Amadeus-22/rpcgate)** — resilient Ethereum JSON-RPC
+**[rpcgate](https://github.com/NER-ELOHIM/rpcgate)** — resilient Ethereum JSON-RPC
 gateway: failover, circuit breakers, routing by block height, safe caching and
 per-provider metrics, proven with chaos tests. Go.
 
@@ -113,7 +113,7 @@ per-provider metrics, proven with chaos tests. Go.
 risky ERC-20 approvals and drain patterns across EVM chains, reorg-safe, with
 Sign-In with Ethereum and one-click revoke through MetaMask. Go, Solidity, React + TypeScript.
 
-**[klever-contracts](https://github.com/Amadeus-22/klever-contracts)** — smart
+**[klever-contracts](https://github.com/NER-ELOHIM/klever-contracts)** — smart
 contracts for KleverChain: a KLV vault with a per-period spending limit, deployed
 and exercised on testnet, with a toolchain setup that builds. Rust.
 
@@ -121,7 +121,7 @@ and exercised on testnet, with a toolchain setup that builds. Rust.
 [QuantConnect](https://github.com/QuantConnect), with predictive modelling in
 Python and R.
 
-**[editalis-cloud](https://github.com/Amadeus-22/editalis-cloud)** — infrastructure
+**[editalis-cloud](https://github.com/NER-ELOHIM/editalis-cloud)** — infrastructure
 as code for a WhatsApp alerts product: AWS with Terraform, Helm charts and Argo CD,
 checked in CI with Checkov and Trivy.
 
