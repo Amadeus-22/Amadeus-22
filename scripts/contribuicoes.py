@@ -3,7 +3,9 @@
 
 O README dizia "54 pull requests merged" à mão e ficava velho a cada PR aceito.
 Este script pergunta à API de busca do GitHub, agrupa por dono do repositório e
-desenha as barras nos dois temas, desktop e celular. O workflow
+desenha as barras nos dois temas, desktop e celular. Também grava
+assets/oss.json, a lista completa que a página interativa do portfólio
+(amadeus-22.github.io/portfolio/open-source/) lê: uma fonte só para os dois. O workflow
 .github/workflows/contribuicoes.yml roda isto a cada hora e só faz commit quando o
 gráfico muda: não há data no SVG justamente para não gerar commit à toa.
 
@@ -22,24 +24,25 @@ AUTOR = "Amadeus-22"
 # open source).
 EXCLUIR = ["Amadeus-22", "NER-ELOHIM", "AM-TIIX", "asllanmaciel"]
 
-# Nome de exibição por dono. Um dono que não está aqui aparece com o login do
-# GitHub, então uma organização nova entra sozinha no gráfico.
-NOMES = {
-    "QuantConnect": "QuantConnect",
-    "klever-io": "Klever",
-    "linuxmint": "Linux Mint",
-    "michaelhly": "Solana",
-    "terracodeiac": "TerraCode",
-    "binance": "Binance",
-    "ccxt": "ccxt",
-    "ethstaker": "ethstaker",
-    "grafana": "Grafana",
-    "google": "Google OSV",
-    "freqtrade": "freqtrade",
-    "crowdsecurity": "CrowdSec",
-    "projectdiscovery": "ProjectDiscovery",
-    "akaunting": "Akaunting",
-    "canonical": "Canonical",
+# Nome de exibição e área (o filtro da página interativa) por dono. Um dono que
+# não está aqui aparece com o login do GitHub na área "other", então uma
+# organização nova entra sozinha no gráfico.
+ORGS = {
+    "QuantConnect":     ("QuantConnect", "markets"),
+    "binance":          ("Binance", "markets"),
+    "ccxt":             ("ccxt", "markets"),
+    "freqtrade":        ("freqtrade", "markets"),
+    "klever-io":        ("Klever", "blockchain"),
+    "michaelhly":       ("Solana", "blockchain"),
+    "ethstaker":        ("ethstaker", "blockchain"),
+    "linuxmint":        ("Linux Mint", "infra"),
+    "grafana":          ("Grafana", "infra"),
+    "terracodeiac":     ("TerraCode", "infra"),
+    "canonical":        ("Canonical", "infra"),
+    "google":           ("Google OSV", "security"),
+    "crowdsecurity":    ("CrowdSec", "security"),
+    "projectdiscovery": ("ProjectDiscovery", "security"),
+    "akaunting":        ("Akaunting", "other"),
 }
 
 TEMAS = {
@@ -53,7 +56,7 @@ TEMAS = {
 def buscar():
     q = f"is:pr is:merged author:{AUTOR} " + " ".join(f"-user:{u}" for u in EXCLUIR)
     token = os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN")
-    donos, pagina = Counter(), 1
+    prs, pagina = [], 1
     while True:
         url = "https://api.github.com/search/issues?" + urllib.parse.urlencode(
             {"q": q, "per_page": 100, "page": pagina})
@@ -65,11 +68,14 @@ def buscar():
         if dados.get("incomplete_results"):
             sys.exit("a busca do GitHub voltou incompleta; nada foi alterado")
         for it in dados["items"]:
-            donos[it["repository_url"].split("/")[-2]] += 1
+            dono, repo = it["repository_url"].split("/")[-2:]
+            nome, area = ORGS.get(dono, (dono, "other"))
+            prs.append({"org": nome, "area": area, "repo": f"{dono}/{repo}", "title": it["title"],
+                        "url": it["html_url"], "merged": (it["pull_request"].get("merged_at") or "")[:10]})
         if pagina * 100 >= dados["total_count"] or not dados["items"]:
             break
         pagina += 1
-    return donos
+    return sorted(prs, key=lambda p: p["merged"], reverse=True)
 
 
 def esc(t):
@@ -124,12 +130,11 @@ def svg(linhas, total, tema, movel):
 
 
 def main():
-    donos = buscar()
-    if not donos:
+    prs = buscar()
+    if not prs:
         sys.exit("nenhum PR encontrado; nada foi alterado")
-    por_nome = Counter()
-    for dono, n in donos.items():
-        por_nome[NOMES.get(dono, dono)] += n
+    (OUT / "oss.json").write_text(json.dumps(prs, ensure_ascii=False, indent=1) + "\n")
+    por_nome = Counter(p["org"] for p in prs)
     linhas = sorted(por_nome.items(), key=lambda kv: (-kv[1], kv[0].lower()))
     total = sum(por_nome.values())
     for tema, suf in (("dark", ""), ("light", "-light")):

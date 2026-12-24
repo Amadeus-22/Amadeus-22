@@ -140,14 +140,16 @@ filters out bounty farms, and a curated weekly magazine. Go and PHP.
 </p>
 
 <p align="center">
-<picture>
+<a href="https://amadeus-22.github.io/portfolio/open-source/"><picture>
   <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="./assets/oss-chart-m.svg">
   <source media="(max-width: 700px) and (prefers-color-scheme: light)" srcset="./assets/oss-chart-m-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/oss-chart.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/oss-chart-light.svg">
   <img src="./assets/oss-chart.svg" width="100%" alt="Pull requests merged upstream, by organization, updated hourly from the GitHub API">
-</picture>
+</picture></a>
 </p>
+
+<p align="center"><a href="https://amadeus-22.github.io/portfolio/open-source/"><b>Interactive view →</b></a> filter by area and period, open each organization's pull requests</p>
 
 Every fix ships with a test that fails before it and passes after.
 

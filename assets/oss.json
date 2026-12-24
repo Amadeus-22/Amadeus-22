@@ -1,0 +1,474 @@
+[
+ {
+  "org": "ProjectDiscovery",
+  "area": "security",
+  "repo": "projectdiscovery/nuclei-templates",
+  "title": "fix: version bounds in five CVE templates",
+  "url": "https://github.com/projectdiscovery/nuclei-templates/pull/18597",
+  "merged": "2026-12-23"
+ },
+ {
+  "org": "QuantConnect",
+  "area": "markets",
+  "repo": "QuantConnect/Documentation",
+  "title": "Fix the TradeBar fallback price and the LIT example fill rule",
+  "url": "https://github.com/QuantConnect/Documentation/pull/3033",
+  "merged": "2026-12-23"
+ },
+ {
+  "org": "QuantConnect",
+  "area": "markets",
+  "repo": "QuantConnect/Lean",
+  "title": "Cap Tastytrade stock and ETF option opening fees at $10 per leg",
+  "url": "https://github.com/QuantConnect/Lean/pull/10391",
+  "merged": "2026-12-22"
+ },
+ {
+  "org": "QuantConnect",
+  "area": "markets",
+  "repo": "QuantConnect/Lean",
+  "title": "Charge IB India equities 1 basis point of the trade value",
+  "url": "https://github.com/QuantConnect/Lean/pull/10267",
+  "merged": "2026-12-22"
+ },
+ {
+  "org": "CrowdSec",
+  "area": "security",
+  "repo": "crowdsecurity/hub",
+  "title": "sshd-logs: parse PerSourcePenalties drop lines (OpenSSH 9.8+)",
+  "url": "https://github.com/crowdsecurity/hub/pull/2073",
+  "merged": "2026-12-21"
+ },
+ {
+  "org": "Klever",
+  "area": "blockchain",
+  "repo": "klever-io/klever-go",
+  "title": "fix(logging): prune old log files when they exceed maxBackups",
+  "url": "https://github.com/klever-io/klever-go/pull/231",
+  "merged": "2026-12-19"
+ },
+ {
+  "org": "QuantConnect",
+  "area": "markets",
+  "repo": "QuantConnect/lean-cli",
+  "title": "bug: stop the container when the CLI is terminated, not only on Ctrl+C",
+  "url": "https://github.com/QuantConnect/lean-cli/pull/712",
+  "merged": "2026-12-18"
+ },
+ {
+  "org": "QuantConnect",
+  "area": "markets",
+  "repo": "QuantConnect/lean-cli",
+  "title": "bug: keep the encryption key path on cloud pull --encrypt",
+  "url": "https://github.com/QuantConnect/lean-cli/pull/689",
+  "merged": "2026-12-18"
+ },
+ {
+  "org": "ethstaker",
+  "area": "blockchain",
+  "repo": "ethstaker/eth-docker",
+  "title": "Pass HOST_IP to Grandine consensus in grandine.yml",
+  "url": "https://github.com/ethstaker/eth-docker/pull/2998",
+  "merged": "2026-12-09"
+ },
+ {
+  "org": "ccxt",
+  "area": "markets",
+  "repo": "ccxt/ccxt",
+  "title": "fix(mercado): parseOrder fee currency is the base asset on buy orders",
+  "url": "https://github.com/ccxt/ccxt/pull/31415",
+  "merged": "2026-12-01"
+ },
+ {
+  "org": "Linux Mint",
+  "area": "infra",
+  "repo": "linuxmint/warpinator",
+  "title": "util.py: Fix TypeError when a received path cannot be resolved",
+  "url": "https://github.com/linuxmint/warpinator/pull/266",
+  "merged": "2026-11-27"
+ },
+ {
+  "org": "Klever",
+  "area": "blockchain",
+  "repo": "klever-io/klever-go",
+  "title": "fix(network): copy consensus peers before dropping origin",
+  "url": "https://github.com/klever-io/klever-go/pull/216",
+  "merged": "2026-11-26"
+ },
+ {
+  "org": "ethstaker",
+  "area": "blockchain",
+  "repo": "ethstaker/eth-docker",
+  "title": "Initialize node_reachable in ethdo entrypoint",
+  "url": "https://github.com/ethstaker/eth-docker/pull/2988",
+  "merged": "2026-11-25"
+ },
+ {
+  "org": "freqtrade",
+  "area": "markets",
+  "repo": "freqtrade/freqtrade",
+  "title": "fix: label weekly trades_to_ohlcv candles by their open date",
+  "url": "https://github.com/freqtrade/freqtrade/pull/13783",
+  "merged": "2026-11-25"
+ },
+ {
+  "org": "ccxt",
+  "area": "markets",
+  "repo": "ccxt/ccxt",
+  "title": "fix(mercado): fetchMyTrades fee read fee_rate as the fee cost",
+  "url": "https://github.com/ccxt/ccxt/pull/31340",
+  "merged": "2026-11-25"
+ },
+ {
+  "org": "Solana",
+  "area": "blockchain",
+  "repo": "michaelhly/solana-py",
+  "title": "Compare commitments by value in commitment_comparator",
+  "url": "https://github.com/michaelhly/solana-py/pull/734",
+  "merged": "2026-11-24"
+ },
+ {
+  "org": "Klever",
+  "area": "blockchain",
+  "repo": "klever-io/klever-go",
+  "title": "fix(storage): take the write lock in TimeCache.ResetAll",
+  "url": "https://github.com/klever-io/klever-go/pull/202",
+  "merged": "2026-11-23"
+ },
+ {
+  "org": "Klever",
+  "area": "blockchain",
+  "repo": "klever-io/klever-go",
+  "title": "fix(api): report an unknown asset or marketplace as not found",
+  "url": "https://github.com/klever-io/klever-go/pull/194",
+  "merged": "2026-11-23"
+ },
+ {
+  "org": "Solana",
+  "area": "blockchain",
+  "repo": "michaelhly/solana-py",
+  "title": "Mark the vote withdraw authority as read-only",
+  "url": "https://github.com/michaelhly/solana-py/pull/730",
+  "merged": "2026-11-17"
+ },
+ {
+  "org": "TerraCode",
+  "area": "infra",
+  "repo": "terracodeiac/terracode",
+  "title": "fix(server): one busy rule for terraform and git on the same project",
+  "url": "https://github.com/terracodeiac/terracode/pull/13",
+  "merged": "2026-11-17"
+ },
+ {
+  "org": "Binance",
+  "area": "markets",
+  "repo": "binance/binance-connector-python",
+  "title": "fix(common): percent-encode proxy credentials",
+  "url": "https://github.com/binance/binance-connector-python/pull/583",
+  "merged": "2026-11-17"
+ },
+ {
+  "org": "Google OSV",
+  "area": "security",
+  "repo": "google/osv.dev",
+  "title": "fix: order TuxCare CentOS, CentOS-Stream, OracleLinux and RHEL versions as RPM",
+  "url": "https://github.com/google/osv.dev/pull/6357",
+  "merged": "2026-11-13"
+ },
+ {
+  "org": "TerraCode",
+  "area": "infra",
+  "repo": "terracodeiac/terracode",
+  "title": "fix(server): apply the 1 MB read limit to every write path",
+  "url": "https://github.com/terracodeiac/terracode/pull/10",
+  "merged": "2026-11-13"
+ },
+ {
+  "org": "TerraCode",
+  "area": "infra",
+  "repo": "terracodeiac/terracode",
+  "title": "fix(server): refuse to rename an allowed root, like delete already does",
+  "url": "https://github.com/terracodeiac/terracode/pull/9",
+  "merged": "2026-11-12"
+ },
+ {
+  "org": "TerraCode",
+  "area": "infra",
+  "repo": "terracodeiac/terracode",
+  "title": "fix(server): refuse to apply a saved plan older than the configuration",
+  "url": "https://github.com/terracodeiac/terracode/pull/14",
+  "merged": "2026-11-10"
+ },
+ {
+  "org": "Linux Mint",
+  "area": "infra",
+  "repo": "linuxmint/warpinator",
+  "title": "remote_registration.py: Fix TypeError when logging a failed cert request",
+  "url": "https://github.com/linuxmint/warpinator/pull/262",
+  "merged": "2026-11-06"
+ },
+ {
+  "org": "TerraCode",
+  "area": "infra",
+  "repo": "terracodeiac/terracode",
+  "title": "fix(explorer): start in the server's allowed root, not a hardcoded path",
+  "url": "https://github.com/terracodeiac/terracode/pull/6",
+  "merged": "2026-11-05"
+ },
+ {
+  "org": "TerraCode",
+  "area": "infra",
+  "repo": "terracodeiac/terracode",
+  "title": "fix(dev): fail fast when port 5173 or 4173 is already in use",
+  "url": "https://github.com/terracodeiac/terracode/pull/4",
+  "merged": "2026-11-05"
+ },
+ {
+  "org": "Linux Mint",
+  "area": "infra",
+  "repo": "linuxmint/mintupdate",
+  "title": "mintUpdate: Make \"Ignore the current update\" match the source version",
+  "url": "https://github.com/linuxmint/mintupdate/pull/1112",
+  "merged": "2026-11-04"
+ },
+ {
+  "org": "Solana",
+  "area": "blockchain",
+  "repo": "michaelhly/solana-py",
+  "title": "Fix decode_set_authority rejecting Token-2022 authority types",
+  "url": "https://github.com/michaelhly/solana-py/pull/718",
+  "merged": "2026-11-04"
+ },
+ {
+  "org": "QuantConnect",
+  "area": "markets",
+  "repo": "QuantConnect/lean-cli",
+  "title": "ci: move macOS 14 jobs to macOS 15, set the release Python once, supported release actions",
+  "url": "https://github.com/QuantConnect/lean-cli/pull/695",
+  "merged": "2026-11-03"
+ },
+ {
+  "org": "Linux Mint",
+  "area": "infra",
+  "repo": "linuxmint/mintsources",
+  "title": "mintSources.py: Don't rank mirrors that return HTTP errors in the speed test",
+  "url": "https://github.com/linuxmint/mintsources/pull/286",
+  "merged": "2026-11-03"
+ },
+ {
+  "org": "Linux Mint",
+  "area": "infra",
+  "repo": "linuxmint/mintsources",
+  "title": "mintSources.py: Show \"Obsolete\" for out of date mirrors",
+  "url": "https://github.com/linuxmint/mintsources/pull/285",
+  "merged": "2026-11-03"
+ },
+ {
+  "org": "Linux Mint",
+  "area": "infra",
+  "repo": "linuxmint/mintcommon",
+  "title": "_flatpak.py: Fix NameError when an addon can't be added for removal",
+  "url": "https://github.com/linuxmint/mintcommon/pull/78",
+  "merged": "2026-11-03"
+ },
+ {
+  "org": "Linux Mint",
+  "area": "infra",
+  "repo": "linuxmint/mintinstall",
+  "title": "mintinstall.py: Fix NameError when screenshot metadata can't be read",
+  "url": "https://github.com/linuxmint/mintinstall/pull/518",
+  "merged": "2026-11-03"
+ },
+ {
+  "org": "QuantConnect",
+  "area": "markets",
+  "repo": "QuantConnect/lean-cli",
+  "title": "bug: count the retries in safe_save",
+  "url": "https://github.com/QuantConnect/lean-cli/pull/686",
+  "merged": "2026-10-30"
+ },
+ {
+  "org": "Grafana",
+  "area": "infra",
+  "repo": "grafana/loki",
+  "title": "fix(logql): Extract labels referenced as $.field in line_format and label_format 🤖🤖🤖",
+  "url": "https://github.com/grafana/loki/pull/24989",
+  "merged": "2026-10-28"
+ },
+ {
+  "org": "QuantConnect",
+  "area": "markets",
+  "repo": "QuantConnect/lean-cli",
+  "title": "bug: keep '=' in extra docker config environment values",
+  "url": "https://github.com/QuantConnect/lean-cli/pull/680",
+  "merged": "2026-10-27"
+ },
+ {
+  "org": "Klever",
+  "area": "blockchain",
+  "repo": "klever-io/klever-go",
+  "title": "fix(txpool): drop nil entries from the paginated mempool listing",
+  "url": "https://github.com/klever-io/klever-go/pull/175",
+  "merged": "2026-10-27"
+ },
+ {
+  "org": "Linux Mint",
+  "area": "infra",
+  "repo": "linuxmint/mintupdate",
+  "title": "rel_upgrade_root: Import syslog",
+  "url": "https://github.com/linuxmint/mintupdate/pull/1099",
+  "merged": "2026-10-27"
+ },
+ {
+  "org": "Klever",
+  "area": "blockchain",
+  "repo": "klever-io/klever-go",
+  "title": "fix(api): document time.Duration fields as int64 in swagger",
+  "url": "https://github.com/klever-io/klever-go/pull/170",
+  "merged": "2026-10-27"
+ },
+ {
+  "org": "Klever",
+  "area": "blockchain",
+  "repo": "klever-io/klever-go",
+  "title": "fix(api): answer 400 for a non-numeric page in the transaction pool",
+  "url": "https://github.com/klever-io/klever-go/pull/178",
+  "merged": "2026-10-26"
+ },
+ {
+  "org": "Klever",
+  "area": "blockchain",
+  "repo": "klever-io/klever-go",
+  "title": "test(sharding): pin that observer, leaving and unknown validators enter no list",
+  "url": "https://github.com/klever-io/klever-go/pull/176",
+  "merged": "2026-10-26"
+ },
+ {
+  "org": "Linux Mint",
+  "area": "infra",
+  "repo": "linuxmint/mintmenu",
+  "title": "easybuttons.py: Fix \"Launch when I log in\" not cleaning the Exec line",
+  "url": "https://github.com/linuxmint/mintmenu/pull/291",
+  "merged": "2026-10-26"
+ },
+ {
+  "org": "Klever",
+  "area": "blockchain",
+  "repo": "klever-io/klever-go",
+  "title": "test(sharding): replace empty allValidatorsInfo tests with a real one",
+  "url": "https://github.com/klever-io/klever-go/pull/173",
+  "merged": "2026-10-26"
+ },
+ {
+  "org": "Klever",
+  "area": "blockchain",
+  "repo": "klever-io/klever-go",
+  "title": "fix(sharding): guard nodesCoordinator.validatorsInfo with a mutex",
+  "url": "https://github.com/klever-io/klever-go/pull/172",
+  "merged": "2026-10-26"
+ },
+ {
+  "org": "Binance",
+  "area": "markets",
+  "repo": "binance/binance-connector-python",
+  "title": "fix(common): restore signature user data subscriptions after a reconnect",
+  "url": "https://github.com/binance/binance-connector-python/pull/581",
+  "merged": "2026-10-23"
+ },
+ {
+  "org": "Binance",
+  "area": "markets",
+  "repo": "binance/binance-connector-python",
+  "title": "fix(common): forget a dropped stream connection's subscriptions",
+  "url": "https://github.com/binance/binance-connector-python/pull/580",
+  "merged": "2026-10-23"
+ },
+ {
+  "org": "Binance",
+  "area": "markets",
+  "repo": "binance/binance-connector-python",
+  "title": "fix(common): use enum values in WebSocket stream names",
+  "url": "https://github.com/binance/binance-connector-python/pull/577",
+  "merged": "2026-10-23"
+ },
+ {
+  "org": "Solana",
+  "area": "blockchain",
+  "repo": "michaelhly/solana-py",
+  "title": "Fix parse_security_txt silently truncating data when the footer is missing",
+  "url": "https://github.com/michaelhly/solana-py/pull/716",
+  "merged": "2026-10-22"
+ },
+ {
+  "org": "Solana",
+  "area": "blockchain",
+  "repo": "michaelhly/solana-py",
+  "title": "Fix decode_sync_native accepting any instruction",
+  "url": "https://github.com/michaelhly/solana-py/pull/711",
+  "merged": "2026-10-22"
+ },
+ {
+  "org": "QuantConnect",
+  "area": "markets",
+  "repo": "QuantConnect/lean-cli",
+  "title": "bug: ignore non-deployment entries in the project's live directory",
+  "url": "https://github.com/QuantConnect/lean-cli/pull/677",
+  "merged": "2026-10-15"
+ },
+ {
+  "org": "Binance",
+  "area": "markets",
+  "repo": "binance/binance-connector-python",
+  "title": "fix(common): sign the session logon re-sent after a reconnect",
+  "url": "https://github.com/binance/binance-connector-python/pull/572",
+  "merged": "2026-10-15"
+ },
+ {
+  "org": "QuantConnect",
+  "area": "markets",
+  "repo": "QuantConnect/lean-cli",
+  "title": "bug: generate a valid class name when the project name starts with a digit",
+  "url": "https://github.com/QuantConnect/lean-cli/pull/674",
+  "merged": "2026-10-14"
+ },
+ {
+  "org": "QuantConnect",
+  "area": "markets",
+  "repo": "QuantConnect/lean-cli",
+  "title": "bug: accept urls in --notify-webhooks",
+  "url": "https://github.com/QuantConnect/lean-cli/pull/672",
+  "merged": "2026-10-14"
+ },
+ {
+  "org": "QuantConnect",
+  "area": "markets",
+  "repo": "QuantConnect/lean-cli",
+  "title": "bug: parse docker images with a registry port",
+  "url": "https://github.com/QuantConnect/lean-cli/pull/670",
+  "merged": "2026-10-14"
+ },
+ {
+  "org": "QuantConnect",
+  "area": "markets",
+  "repo": "QuantConnect/lean-cli",
+  "title": "bug: show original choice casing in invalid choice errors",
+  "url": "https://github.com/QuantConnect/lean-cli/pull/667",
+  "merged": "2026-10-14"
+ },
+ {
+  "org": "Solana",
+  "area": "blockchain",
+  "repo": "michaelhly/solana-py",
+  "title": "Fix cluster_api_url(\"mainnet\") raising AttributeError",
+  "url": "https://github.com/michaelhly/solana-py/pull/707",
+  "merged": "2026-10-12"
+ },
+ {
+  "org": "Akaunting",
+  "area": "other",
+  "repo": "akaunting/akaunting",
+  "title": "Fixed database host and port not being applied to the current connection on install",
+  "url": "https://github.com/akaunting/akaunting/pull/3378",
+  "merged": "2026-09-13"
+ }
+]
