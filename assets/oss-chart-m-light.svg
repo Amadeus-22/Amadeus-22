@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="730" viewBox="0 0 560 730" role="img" aria-labelledby="t">
+  <title id="t">59 pull requests merged upstream across 14 organizations: QuantConnect 13; Klever 10; Linux Mint 9; Solana 6; TerraCode 6; Binance 5; ccxt 2; ethstaker 2; Akaunting 1; CrowdSec 1; freqtrade 1; Google OSV 1; Grafana 1; ProjectDiscovery 1</title>
+  <defs>
+    <linearGradient id="r" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#c1121f" stop-opacity="0.25"/>
+      <stop offset="0.5" stop-color="#c1121f"/>
+      <stop offset="1" stop-color="#c1121f" stop-opacity="0.25"/>
+    </linearGradient>
+    <linearGradient id="b" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#c1121f" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#c1121f"/>
+    </linearGradient>
+  </defs>
+  <rect width="560" height="730" fill="#eef1f5"/>
+  <rect x="0" y="0" width="560" height="3" fill="url(#r)"/>
+  <g stroke="#c1121f" stroke-width="2.2" fill="none" opacity="0.9">
+    <path d="M10 32 L10 10 L32 10"/><path d="M528 10 L550 10 L550 32"/>
+    <path d="M10 698 L10 720 L32 720"/><path d="M528 720 L550 720 L550 698"/>
+  </g>
+  <text x="36" y="68" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="38" font-weight="700" fill="#c1121f">59</text>
+  <text x="99.12" y="62" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="18" font-weight="700" fill="#111820" letter-spacing="1.5">PULL REQUESTS MERGED UPSTREAM</text>
+  <text x="99.12" y="90" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="16" fill="#4a5a6b">14 organizations · updated automatically</text>
+  <line x1="36" y1="106" x2="524" y2="106" stroke="#8fa2bb" stroke-width="1.4" opacity="0.8"/>
+  <text x="36" y="150" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" fill="#33414f">QuantConnect</text>
+  <rect x="266" y="132" width="188" height="22" rx="3" fill="#dfe4ec"/>
+  <rect x="266" y="132" width="188" height="22" rx="3" fill="url(#b)"/>
+  <text x="524" y="150" text-anchor="end" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#111820">13</text>
+  <text x="36" y="190" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" fill="#33414f">Klever</text>
+  <rect x="266" y="172" width="188" height="22" rx="3" fill="#dfe4ec"/>
+  <rect x="266" y="172" width="145" height="22" rx="3" fill="url(#b)"/>
+  <text x="524" y="190" text-anchor="end" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#111820">10</text>
+  <text x="36" y="230" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" fill="#33414f">Linux Mint</text>
+  <rect x="266" y="212" width="188" height="22" rx="3" fill="#dfe4ec"/>
+  <rect x="266" y="212" width="130" height="22" rx="3" fill="url(#b)"/>
+  <text x="524" y="230" text-anchor="end" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#111820">9</text>
+  <text x="36" y="270" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" fill="#33414f">Solana</text>
+  <rect x="266" y="252" width="188" height="22" rx="3" fill="#dfe4ec"/>
+  <rect x="266" y="252" width="87" height="22" rx="3" fill="url(#b)"/>
+  <text x="524" y="270" text-anchor="end" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#111820">6</text>
+  <text x="36" y="310" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" fill="#33414f">TerraCode</text>
+  <rect x="266" y="292" width="188" height="22" rx="3" fill="#dfe4ec"/>
+  <rect x="266" y="292" width="87" height="22" rx="3" fill="url(#b)"/>
+  <text x="524" y="310" text-anchor="end" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#111820">6</text>
+  <text x="36" y="350" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" fill="#33414f">Binance</text>
+  <rect x="266" y="332" width="188" height="22" rx="3" fill="#dfe4ec"/>
+  <rect x="266" y="332" width="72" height="22" rx="3" fill="url(#b)"/>
+  <text x="524" y="350" text-anchor="end" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#111820">5</text>
+  <text x="36" y="390" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" fill="#33414f">ccxt</text>
+  <rect x="266" y="372" width="188" height="22" rx="3" fill="#dfe4ec"/>
+  <rect x="266" y="372" width="29" height="22" rx="3" fill="url(#b)"/>
+  <text x="524" y="390" text-anchor="end" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#111820">2</text>
+  <text x="36" y="430" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" fill="#33414f">ethstaker</text>
+  <rect x="266" y="412" width="188" height="22" rx="3" fill="#dfe4ec"/>
+  <rect x="266" y="412" width="29" height="22" rx="3" fill="url(#b)"/>
+  <text x="524" y="430" text-anchor="end" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#111820">2</text>
+  <text x="36" y="470" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" fill="#33414f">Akaunting</text>
+  <rect x="266" y="452" width="188" height="22" rx="3" fill="#dfe4ec"/>
+  <rect x="266" y="452" width="14" height="22" rx="3" fill="url(#b)"/>
+  <text x="524" y="470" text-anchor="end" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#111820">1</text>
+  <text x="36" y="510" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" fill="#33414f">CrowdSec</text>
+  <rect x="266" y="492" width="188" height="22" rx="3" fill="#dfe4ec"/>
+  <rect x="266" y="492" width="14" height="22" rx="3" fill="url(#b)"/>
+  <text x="524" y="510" text-anchor="end" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#111820">1</text>
+  <text x="36" y="550" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" fill="#33414f">freqtrade</text>
+  <rect x="266" y="532" width="188" height="22" rx="3" fill="#dfe4ec"/>
+  <rect x="266" y="532" width="14" height="22" rx="3" fill="url(#b)"/>
+  <text x="524" y="550" text-anchor="end" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#111820">1</text>
+  <text x="36" y="590" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" fill="#33414f">Google OSV</text>
+  <rect x="266" y="572" width="188" height="22" rx="3" fill="#dfe4ec"/>
+  <rect x="266" y="572" width="14" height="22" rx="3" fill="url(#b)"/>
+  <text x="524" y="590" text-anchor="end" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#111820">1</text>
+  <text x="36" y="630" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" fill="#33414f">Grafana</text>
+  <rect x="266" y="612" width="188" height="22" rx="3" fill="#dfe4ec"/>
+  <rect x="266" y="612" width="14" height="22" rx="3" fill="url(#b)"/>
+  <text x="524" y="630" text-anchor="end" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#111820">1</text>
+  <text x="36" y="670" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" fill="#33414f">ProjectDiscovery</text>
+  <rect x="266" y="652" width="188" height="22" rx="3" fill="#dfe4ec"/>
+  <rect x="266" y="652" width="14" height="22" rx="3" fill="url(#b)"/>
+  <text x="524" y="670" text-anchor="end" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#111820">1</text>
+</svg>

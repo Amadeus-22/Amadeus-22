@@ -139,29 +139,25 @@ filters out bounty farms, and a curated weekly magazine. Go and PHP.
 </picture>
 </p>
 
-**54 pull requests merged** upstream, most of them market, blockchain and Linux infrastructure, each with a test that fails before the fix and passes after it.
+<p align="center">
+<picture>
+  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="./assets/oss-chart-m.svg">
+  <source media="(max-width: 700px) and (prefers-color-scheme: light)" srcset="./assets/oss-chart-m-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/oss-chart.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/oss-chart-light.svg">
+  <img src="./assets/oss-chart.svg" width="100%" alt="Pull requests merged upstream, by organization, updated hourly from the GitHub API">
+</picture>
+</p>
 
-**Markets and trading**
+Every fix ships with a test that fails before it and passes after.
 
-- **Binance** binance-connector-python — 5 merged, shipped in `binance-common` 4.6.0 and 4.7.0: [signed session re-logon after a reconnect](https://github.com/binance/binance-connector-python/pull/572), [user data subscriptions restored after a reconnect](https://github.com/binance/binance-connector-python/pull/581), [streams resubscribed after a dropped connection](https://github.com/binance/binance-connector-python/pull/580), [enum values in stream names](https://github.com/binance/binance-connector-python/pull/577), [percent-encoded proxy credentials](https://github.com/binance/binance-connector-python/pull/583); plus [in-flight requests lost on reconnect](https://github.com/binance/binance-connector-python/issues/587), reported with a reproduction and fixed by Binance in 4.9.0
-- **QuantConnect** lean-cli — 10 merged, including [stopping the container when the CLI is terminated](https://github.com/QuantConnect/lean-cli/pull/712), [the key path kept on `cloud pull --encrypt`](https://github.com/QuantConnect/lean-cli/pull/689), [Docker images with a registry port](https://github.com/QuantConnect/lean-cli/pull/670) and [URLs in `--notify-webhooks`](https://github.com/QuantConnect/lean-cli/pull/672)
-- **QuantConnect** Lean — [Interactive Brokers fee: charge the per-order maximum when it is below the minimum](https://github.com/QuantConnect/Lean/pull/10016), co-authored in [Lean master](https://github.com/QuantConnect/Lean/commit/8ea507e1) (C#)
-- **ccxt** — 2 merged in the Mercado Bitcoin exchange: [trade fees read from `fee_rate`](https://github.com/ccxt/ccxt/pull/31340) and [the fee currency of buy orders](https://github.com/ccxt/ccxt/pull/31415) (TypeScript, transpiled to Python and PHP) · **freqtrade** — [weekly candles labelled by their open date](https://github.com/freqtrade/freqtrade/pull/13783)
-- **Solana** solana-py — 6 merged, including [`decode_sync_native` accepting any instruction](https://github.com/michaelhly/solana-py/pull/711) and [the vote withdraw authority marked read-only](https://github.com/michaelhly/solana-py/pull/730)
+**Highlights**
 
-**Infrastructure and Linux**
-
-- **Linux Mint** — 9 merged across mintupdate, mintsources, mintinstall, mintcommon, mintmenu and warpinator (Python)
-- **Klever** klever-go — 10 merged, including [log rotation that honours `maxBackups`](https://github.com/klever-io/klever-go/pull/231), a [data race in the nodes coordinator](https://github.com/klever-io/klever-go/pull/172), [nil entries in the mempool listing](https://github.com/klever-io/klever-go/pull/175) and [a 400 instead of a 500 for a bad page](https://github.com/klever-io/klever-go/pull/178) (Go)
-- **ethstaker** eth-docker — 2 merged in the Ethereum staking stack (Bash, Docker Compose) · **Grafana** Loki — 1 merged in LogQL (Go)
-- **TerraCode** — 6 merged (Node.js) · **Akaunting** — 1 merged (PHP)
-
-**Security**
-
-- **Google** OSV.dev — [RPM version ordering for TuxCare, CentOS, OracleLinux and RHEL](https://github.com/google/osv.dev/pull/6357), so vulnerability ranges on those distributions resolve correctly (Go)
-- **CrowdSec** hub — in review: [detecting SSH brute force that OpenSSH 9.8+ already penalises](https://github.com/crowdsecurity/hub/pull/2073), found by replaying real sshd logs through the parser
-
-**In review** — [ccxt: Mercado Bitcoin limits and lot size from the v4 API](https://github.com/ccxt/ccxt/pull/31507), [Lean: Tastytrade option fee cap per leg](https://github.com/QuantConnect/Lean/pull/10391), [Canonical chisel: generated paths in sorted order](https://github.com/canonical/chisel/pull/355)
+- **Binance** — [streams resubscribed after a dropped connection](https://github.com/binance/binance-connector-python/pull/580), shipped in `binance-common` 4.6.0
+- **QuantConnect Lean** — [Tastytrade option fees capped per leg](https://github.com/QuantConnect/Lean/pull/10391) (C#)
+- **Klever** — [data race in the nodes coordinator](https://github.com/klever-io/klever-go/pull/172) (Go)
+- **Google OSV.dev** — [RPM version ordering for RHEL-family distros](https://github.com/google/osv.dev/pull/6357) (Go)
+- **CrowdSec** — [SSH brute-force detection for OpenSSH 9.8+](https://github.com/crowdsecurity/hub/pull/2073)
 
 <p align="center">
 <picture>

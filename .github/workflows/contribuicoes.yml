@@ -1,0 +1,40 @@
+# Regenera o gráfico de PRs aceitos upstream (assets/oss-chart*.svg) a partir
+# da API do GitHub. Só faz commit quando um número muda: o SVG não tem data,
+# então uma hora sem PR novo não gera commit.
+name: Contribuições
+
+on:
+  schedule:
+    - cron: "17 * * * *"   # a cada hora, no minuto 17
+  workflow_dispatch:        # botão "Run workflow" para atualizar na hora
+
+permissions:
+  contents: write
+
+concurrency:
+  group: contribuicoes
+  cancel-in-progress: false
+
+jobs:
+  grafico:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Gerar o gráfico
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 -I scripts/contribuicoes.py
+
+      - name: Commit se mudou
+        run: |
+          if git diff --quiet -- assets/; then
+            echo "Sem mudança no gráfico."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/oss-chart*.svg
+          git commit -m "chore: atualiza o gráfico de contribuições"
+          git push
